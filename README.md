@@ -70,3 +70,6 @@ src/
   can jump straight to any candidate's portal by URL.
 - Add more mock candidates in `src/data/mockData.js` if you want a fuller
   pipeline for a specific customer conversation.
+
+---
+Git push verification - Sat, Aug  8, 2026  4:31:05 PM
