@@ -4,7 +4,5 @@ import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  server: {
-    host: true,
-  },
+  base: '/onboard-chaser-ai-demo/',
 })
