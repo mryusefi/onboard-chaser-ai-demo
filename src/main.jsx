@@ -8,7 +8,7 @@ import { OnboardingProvider } from './context/OnboardingContext'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <ToastProvider>
         <OnboardingProvider>
           <App />
