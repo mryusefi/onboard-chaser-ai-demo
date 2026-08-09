@@ -1,4 +1,4 @@
-import { Routes, Route, Navigate } from 'react-router-dom'
+import { Routes, Route, Navigate, Link } from 'react-router-dom'
 import HRLayout from './layouts/HRLayout'
 import CandidateLayout from './layouts/CandidateLayout'
 import Dashboard from './pages/Dashboard'
@@ -29,9 +29,9 @@ export default function App() {
         element={
           <div className="flex min-h-screen flex-col items-center justify-center gap-2 bg-paper text-center">
             <p className="font-display text-lg font-semibold text-ink">Page not found</p>
-            <a href="/dashboard" className="text-sm font-medium text-brand-dark hover:underline">
+            <Link to="/dashboard" className="text-sm font-medium text-brand-dark hover:underline">
               Back to dashboard
-            </a>
+            </Link>
           </div>
         }
       />
